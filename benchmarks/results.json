@@ -1,0 +1,8 @@
+{
+  "events_evaluated": 400,
+  "p50_latency_ms": 0.369,
+  "p95_latency_ms": 0.394,
+  "drift_triggered_at_event": 19,
+  "retrain_count": 1,
+  "peak_memory_mb": 0.064
+}
