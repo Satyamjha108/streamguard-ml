@@ -5,6 +5,7 @@ from __future__ import annotations
 from fastapi import FastAPI
 
 from app.detector import OnlineAnomalyEngine
+from app.production_middleware import install_production_middleware
 from app.schemas import (
     DriftStatusResponse,
     EventRecord,
@@ -19,6 +20,7 @@ app = FastAPI(
     version="0.1.0",
     description="Real-time streaming anomaly detection and PSI/ADWIN concept drift engine.",
 )
+install_production_middleware(app, service_name="streamguard-ml")
 
 _engine = OnlineAnomalyEngine()
 
